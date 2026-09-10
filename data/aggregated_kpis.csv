@@ -1,0 +1,6 @@
+entity_type,total_records,mean_synthetic_score,p95_prevented_loss_amount,anomaly_count
+New Account Credit,234,54.04,103.36,23
+Instant Payment P2P,248,53.51,109.69,19
+Buy-Now-Pay-Later,231,52.13,102.59,30
+Crypto On-Ramp,242,49.86,101.98,23
+Wire Transfer,245,51.4,103.2,21
